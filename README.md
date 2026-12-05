@@ -1,16 +1,34 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Bike Shop Catalogue
 
-Currently, two official plugins are available:
+A responsive web application developed for a local bike shop to showcase bicycles, spare parts and cycling accessories.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The platform provides customers with an easy way to browse the available products, while allowing the shop administrator to manage the product catalogue through a dedicated admin dashboard.
 
-## React Compiler
+**Live Website:** https://vozisitocak.com
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+### Product Catalogue
+Responsive prodict catalogue for desktop and mobile, where the user can browse bicycles, spare parts and accessories by categories. Allow the user to search for items and view product details, prices and images.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Admin Dashboard
+Secure admin dashboard, that allows the shop administrators to manage the product catalogue by adding new products (image, details, in stock/or not, price). The admin can also edit the existing product information. Its purpose it to maintain the product catalogue up to date.
+
+## Technology Used
+
+- **React** – Frontend development.
+- **JavaScript** – Application functionality.
+- **Vite** – Development and build tooling.
+- **React Router** – Client-side navigation.
+- **Supabase** – Database and backend services.
+- **Supabase Storage** – Product image storage.
+- **CSS** – Styling and responsive layouts.
+- **Cloudflare** – Website hosting and domain management.
+
+## Architecture
+
+The application uses a React-based frontend connected to Supabase for data management and product image storage.
+
+Cloudflare handles the website's hosting and domain configuration.
+
